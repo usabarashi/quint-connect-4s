@@ -9,6 +9,17 @@ Needs the [Quint CLI](https://github.com/informalsystems/quint) on the `PATH` (0
 which nixpkgs pins). Artifact `quint-connect-4s`, package `quintconnect4s`; an independent port, not
 an official Quint or Informal Systems project.
 
+## Using it
+
+```scala
+// build.sbt
+resolvers += "jitpack" at "https://jitpack.io"
+libraryDependencies += "com.github.usabarashi" %% "quint-connect-4s" % "v0.1.0"
+```
+
+Tags are published on demand by [JitPack](https://jitpack.io/#usabarashi/quint-connect-4s); the first
+resolve of a tag triggers the build. The artifact is built with Scala 3.10.1.
+
 ## Quick start
 
 Every `action step` branch must be named:
