@@ -14,7 +14,8 @@ an official Quint or Informal Systems project.
 ```scala
 // build.sbt
 resolvers += "jitpack" at "https://jitpack.io"
-libraryDependencies += "com.github.usabarashi" %% "quint-connect-4s" % "v0.1.0"
+// JitPack serves the artifact under its repository name, without a Scala suffix, so use `%` not `%%`
+libraryDependencies += "com.github.usabarashi" % "quint-connect-4s" % "v0.1.0"
 ```
 
 Tags are published on demand by [JitPack](https://jitpack.io/#usabarashi/quint-connect-4s); the first
