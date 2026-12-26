@@ -34,7 +34,7 @@ jobs:
           java-version: "21"
           cache: sbt
       - name: Set up sbt
-        uses: sbt/setup-sbt@v1.5.16
+        uses: sbt/setup-sbt@v1.6.1
       - name: Install the Quint CLI
         run: |
           npm install --global "@informalsystems/quint@${QUINT_VERSION}"
